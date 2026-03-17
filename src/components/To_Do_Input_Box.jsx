@@ -21,7 +21,7 @@ function To_Do_Input_Box({ to_do, set_to_do }) {
 
         <form className="h-auto w-full p-10 flex items-center justify-center gap-3" onSubmit={add_task}>
 
-            <input className="border rounded-lg outline-none h-auto w-auto p-2 text-xl" type="text" placeholder="Enter Your Task" value={input_value} onChange={(e) => set_input_value(e.target.value)} />
+            <input className="border rounded-lg outline-none h-auto w-1/2 p-2 text-xl" type="text" placeholder="Enter Your Task" value={input_value} onChange={(e) => set_input_value(e.target.value)} />
 
             <input className="border rounded-lg h-auto w-auto p-2 text-xl text-white bg-blue-500 cursor-pointer" type="submit" value="Add" />
 
